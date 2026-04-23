@@ -1,0 +1,89 @@
+/* src/App.css */
+body {
+  background-color: #fff0f5; /* Lavender Blush (very light pink) */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+nav {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #ff1493; /* Deep Pink */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav a:hover {
+  color: #ff69b4; /* Hot Pink */
+}
+
+.form-card {
+  background: white;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(255, 20, 147, 0.2);
+  border: 3px solid #ffb6c1; /* Light Pink border */
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  color: #d23669; /* Soft Red/Deep Pink */
+  margin-bottom: 30px;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #ffc0cb;
+  border-radius: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ff1493;
+  box-shadow: 0 0 8px rgba(255, 20, 147, 0.3);
+}
+
+button {
+  background-color: #ff1493;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  background-color: #ff69b4;
+  transform: scale(1.05);
+}
+
+.error-text {
+  color: #ff0000;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.response-box {
+  background: #fff5f7;
+  border: 1px dashed #ff1493;
+  color: #d23669;
+  padding: 15px;
+  border-radius: 15px;
+  margin-top: 20px;
+  text-align: left;
+}
